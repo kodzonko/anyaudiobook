@@ -10,7 +10,7 @@ dependencies = [
     "beautifulsoup4==4.15.0",
     "charset-normalizer==3.5.3",
     "ebooklib==0.21",
-    "edge-tts==7.3.1",
+    "edge-tts==7.4.2",
     "lxml==6.2.1",
     "mammoth==1.13.0",
     "mobi==0.4.1",
